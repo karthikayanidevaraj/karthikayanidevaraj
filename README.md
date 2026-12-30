@@ -1,4 +1,4 @@
-![Karthikayani Devaraj | Data Engineering and Applied Machine Learning at Boston University](assets/event-flow.svg)
+![Karthikayani Devaraj | Data Engineering and Applied Machine Learning at Boston University](assets/karthikayani-waves.svg)
 
 I’m **Karthikayani**, an MS in Data Science student and research assistant at **Boston University**. At Sify Technologies, I investigated network incidents. Today, I build data pipelines and work with speech and medical imaging data.
 
