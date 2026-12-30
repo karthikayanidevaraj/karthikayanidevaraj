@@ -1,38 +1,50 @@
-# Karthikayani Devaraj
+![Karthikayani Devaraj | Data Engineering and Applied Machine Learning at Boston University](assets/event-flow.svg)
 
-I’m a data science master’s student and research assistant at Boston University. I work with speech recordings to study cognitive aging. Before BU, I investigated network incidents at Sify Technologies.
+I’m **Karthikayani**, an MS in Data Science student and research assistant at **Boston University**. At Sify Technologies, I investigated network incidents. Today, I build data pipelines and work with speech and medical imaging data.
 
-I’m interested in full-time data engineering and applied machine learning roles. My projects explore what happens when data arrives malformed, changes hands or needs to be deleted.
+I’m looking for full-time **data engineering** and **applied machine learning** roles across the US. [Connect on LinkedIn ↗](https://www.linkedin.com/in/karthikayani/)
 
-[LinkedIn](https://www.linkedin.com/in/karthikayani/) · [Data engineering case study](#the-epidemic-engine)
+## Selected projects
 
-## Selected work
+### [Amyloid PET quantification](https://github.com/JimmyToluene/MYGO-Centiloid) · Medical imaging
 
-### [ForgetMeRAG](https://github.com/karthikayanidevaraj/ForgetMeRAG) · Python, ChromaDB
+**1st place · BU MedAI Hackathon, amyloid PET challenge**
 
-Can a chatbot repeat something it was asked to forget? Athila Koli and I traced documents through embeddings, metadata and cached answers. In our synthetic tests, both baselines returned the deleted fact on every repeated cached question. Our system returned it on none of those trials and recovered all 60 interrupted deletions.
+Our team used a 3D ResNet-18 to estimate amyloid burden from brain scans acquired with different radiotracers. We achieved the lowest mean absolute error on the challenge leaderboard, **11.79 Centiloids**.
 
-[Experiments and limitations](https://github.com/karthikayanidevaraj/ForgetMeRAG#headline-results) · [Local demo](https://github.com/karthikayanidevaraj/ForgetMeRAG#live-demo)
+### [The Epidemic Engine](case-studies/epidemic-engine.md) · Data engineering
 
-### [Amyloid PET quantification](https://github.com/JimmyToluene/MYGO-Centiloid) · 3D ResNet-18
+What happens when a malformed event reaches a live pipeline? I defined data contracts for **six event types** and wrote the Python validators for our team’s Kafka pipeline. We routed invalid records to a separate topic with enough context to trace each failure.
 
-**First place, amyloid PET challenge at BU’s MedAI Hackathon.** Our team estimated amyloid burden from 3D brain scans collected with different radiotracers. Our model achieved the lowest mean absolute error on the challenge leaderboard, **11.79 Centiloids**.
+[Explore the pipeline and failure tests →](case-studies/epidemic-engine.md)
 
-### The Epidemic Engine
+### [ForgetMeRAG](https://github.com/karthikayanidevaraj/ForgetMeRAG) · AI privacy
 
-**Apache Kafka · Python · Tekton**
+Can a chatbot still quote a deleted document? Athila Koli and I tracked copies across embeddings, metadata and cached answers. In synthetic tests, our system removed **20 of 20 hidden copies** and recovered **60 of 60 interrupted deletions**. We also documented what remained on disk.
 
-Our three-person team built a streaming pipeline for six types of public health events. I defined the event schemas, identity rules and duplicate handling policy, and implemented the reusable Python validation logic.
+[See the experiments](https://github.com/karthikayanidevaraj/ForgetMeRAG#headline-results) · [Run the demo](https://github.com/karthikayanidevaraj/ForgetMeRAG#live-demo)
 
-The central design question was how to keep a malformed record from interrupting downstream processing while preserving enough information to investigate it. Our pipeline sent valid records on for enrichment and routing. Invalid records went to a separate Kafka topic with the reason for rejection and their original location.
+### [Representation in dermatology datasets](https://github.com/karthikayanidevaraj/dermatology-ai-bias-analysis) · Model evaluation
 
-| Illustrative input | Decision | Why it matters |
-|---|---|---|
-| A clinic visit with all required fields and a valid timestamp | Forward for enrichment and routing | Consumers can rely on a consistent event structure. |
-| The same visit with a missing timestamp | Quarantine with a reason and source position | An operator can trace the record without searching the entire stream. |
+I analyzed **656 images** across three skin tone groups. Each group accounted for about a third of the dataset, yet the share of malignant labels varied by **7.5 percentage points**. That gap can change accuracy across groups even when a classifier always makes the same prediction.
 
-Our team completed two end-to-end pipeline runs. This summary uses illustrative examples and keeps the shared course repository private.
+## Research & experience
 
-### [Skin tone representation in dermatology images](https://github.com/karthikayanidevaraj/dermatology-ai-bias-analysis) · pandas, Matplotlib
+**Research Assistant · Boston University**  
+I isolate immediate and delayed recall responses from recorded interviews, transcribe them with Whisper and pair each participant’s transcripts for research on speech and cognitive aging.
 
-I compared diagnosis labels across **656 images**. Each Fitzpatrick group represented about a third of the dataset, yet the proportion labeled malignant varied by **7.5 percentage points**. The analysis shows how that difference can affect group-level accuracy even for a classifier that makes the same prediction every time.
+**Network Operations · Sify Technologies**  
+I monitored more than 200 network nodes and analyzed incident logs and service tickets to identify recurring problems and report on service reliability.
+
+## Technical toolkit
+
+| Area | Tools I’ve worked with |
+| :--- | :--- |
+| Data engineering | Python · SQL · Apache Kafka · Tekton |
+| Machine learning & retrieval | PyTorch · scikit-learn · Whisper · ChromaDB |
+| Analysis & visualization | pandas · Matplotlib · Excel |
+
+## Recognition
+
+**Best Outgoing Student · Class of 2024**  
+Selected as the sole recipient in Computer and Communication Engineering at Sri Sairam Institute of Technology.
