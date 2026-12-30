@@ -2,7 +2,7 @@
 
 I’m **Karthikayani**, an MS in Data Science student and research assistant at **Boston University**. At Sify Technologies, I investigated network incidents. Today, I build data pipelines and work with speech and medical imaging data.
 
-I’m looking for full-time **data engineering** and **applied machine learning** roles across the US. [Connect on LinkedIn ↗](https://www.linkedin.com/in/karthikayani/)
+I’m looking for full-time **data engineering** and **applied machine learning** roles across the US.[Connect on LinkedIn ↗](https://www.linkedin.com/in/karthikayani/)
 
 ## Selected projects
 
